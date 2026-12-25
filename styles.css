@@ -1,0 +1,1170 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-cream: #F5F1EB;
+  --bg-bar: rgba(237, 230, 220, 0.88);
+  --olive-dark: #2C3325;
+  --olive-hover: #1E2419;
+  --text-primary: #1F241D;
+  --text-secondary: #52574E;
+  --border-subtle: rgba(44, 51, 37, 0.22);
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* background-color: var(--bg-cream); */
+  background-color: #f5f1eb78;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.padding-top-bottom-40 {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+/* Top Announcement Bar */
+.announcement-bar {
+  background-color: var(--olive-dark);
+  color: #F5F1EB;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 8px 4.5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 20;
+}
+
+.announcement-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.announcement-item svg {
+  width: 17px;
+  height: 17px;
+  opacity: 0.9;
+}
+
+/* Hero Container */
+.hero-wrapper {
+  position: relative;
+  background-color: var(--bg-cream);
+  min-height: 670px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Right Lifestyle Image + Seamless Masking */
+.hero-bg-media {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 64%;
+  height: calc(100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-slide-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.hero-slide-img.active {
+  opacity: 1;
+}
+
+.hero-slide-img.slide-anatomical {
+  object-fit: fill;
+  object-position: right center;
+  padding: 0px;
+}
+
+.hero-bg-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(90deg,
+      var(--bg-cream) 0%,
+      rgba(245, 241, 235, 0.94) 2%,
+      rgba(245, 241, 235, 0.55) 13%,
+      rgba(245, 241, 235, 0) 41%),
+    linear-gradient(180deg,
+      var(--bg-cream) 0%,
+      rgba(245, 241, 235, 0.72) 12%,
+      rgba(245, 241, 235, 0) 28%),
+    linear-gradient(0deg,
+      rgba(237, 230, 220, 0.45) 0%,
+      rgba(245, 241, 235, 0) 14%)
+}
+
+/* Borderless Navigation */
+.navbar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 4.5%;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.brand svg {
+  width: 42px;
+  height: 42px;
+  color: #5C4942;
+}
+
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 0.95;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.65;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.btn-pill {
+  background-color: var(--olive-dark);
+  color: #F5F1EB;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-pill:hover {
+  background-color: var(--olive-hover);
+  transform: translateY(-1px);
+}
+
+.cart-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.cart-btn svg {
+  width: 26px;
+  height: 26px;
+}
+
+/* Hero Foreground Content */
+.hero-content {
+  position: relative;
+  z-index: 10;
+  padding: 32px 4.5% 42px;
+  max-width: 560px;
+}
+
+.hero-copy-block {
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.hero-copy-block.is-transitioning {
+  opacity: 0;
+  transform: translateY(5px);
+}
+
+/* .hero-title {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(38px, 4.2vw, 54px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+} */
+
+.hero-title {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(38px, 4.2vw, 46px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 26px;
+  line-height: 1.5;
+}
+
+.hero-benefits {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.hero-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.hero-benefits svg {
+  width: 23px;
+  height: 23px;
+  color: #4D453E;
+  flex-shrink: 0;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: var(--olive-dark);
+  color: #F5F1EB;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 15px 28px;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--olive-hover);
+}
+
+.btn-secondary {
+  background-color: rgba(245, 241, 235, 0.75);
+  backdrop-filter: blur(4px);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 15px 28px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #FFFFFF;
+  border-color: var(--text-primary);
+}
+
+/* Social Proof */
+.social-proof {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar-stack {
+  display: flex;
+}
+
+.avatar-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--bg-cream);
+  margin-left: -8px;
+  background-color: #C7BDB2;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.avatar-dot:first-child {
+  margin-left: 0;
+}
+
+.social-proof span {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Centered Bottom Indicator Dots */
+.hero-dots-wrap {
+  position: relative;
+  z-index: 15;
+  display: flex;
+  top: -42px;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 0px;
+}
+
+.slider-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0px 12px;
+  border-radius: 999px;
+  /* background-color: rgba(245, 241, 235, 0.72); */
+  backdrop-filter: blur(6px);
+}
+
+.slider-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  border: none;
+  background-color: rgba(44, 51, 37, 0.28);
+  cursor: pointer;
+  padding: 0;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.slider-dot:hover {
+  background-color: rgba(44, 51, 37, 0.55);
+}
+
+.slider-dot.active {
+  width: 22px;
+  background-color: var(--olive-dark);
+}
+
+/* Narrow, Subtle Bottom Feature Bar */
+.bottom-feature-bar {
+  position: relative;
+  z-index: 10;
+  background-color: var(--bg-bar);
+  backdrop-filter: blur(6px);
+  padding: 12px 4.5%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feature-item svg {
+  width: 24px;
+  height: 24px;
+  color: #4A463F;
+  flex-shrink: 0;
+}
+
+.feature-text h4 {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.feature-text p {
+  font-size: 10.5px;
+  color: var(--text-secondary);
+  line-height: 1.25;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1100px) {
+  .hero-bg-media {
+    width: 72%;
+  }
+
+  .bottom-feature-bar {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 14px 4.5%;
+  }
+}
+
+@media (max-width: 768px) {
+  .announcement-bar {
+    justify-content: center;
+  }
+
+  .announcement-item:nth-child(2),
+  .announcement-item:nth-child(3) {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-bg-media {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    order: 2;
+  }
+
+  .hero-bg-media::after {
+    background: linear-gradient(180deg, var(--bg-cream) 0%, rgba(245, 241, 235, 0) 35%);
+  }
+
+  .hero-content {
+    order: 1;
+    padding: 24px 5% 12px;
+  }
+
+  .hero-dots-wrap {
+    order: 3;
+    padding: 10px 0;
+  }
+
+  .bottom-feature-bar {
+    order: 4;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+
+
+
+
+
+
+
+css
+
+/* =========================================================
+   Science & Ergonomic Bento Grid — Larger Visuals & Rich Contrast
+   ========================================================= */
+.science-section {
+  background: linear-gradient(180deg, #F5F1EB 0%, #EFE9DF 100%);
+  padding: 72px 4% 88px;
+  border-top: 1px solid rgba(44, 51, 37, 0.1);
+}
+
+.science-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.science-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.section-eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #6B5B4E;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+/* Tighter 2-Column Asymmetrical Bento Layout */
+.science-bento-grid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.bento-left-col {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 18px;
+}
+
+.bento-right-col {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* Shared Card Styling */
+.bento-card {
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(44, 51, 37, 0.08);
+}
+
+/* Card Color Variants */
+.card-sand {
+  background: radial-gradient(circle at 70% 35%, #F8F4ED 0%, #E7DDD0 100%);
+  border: 1px solid rgba(44, 51, 37, 0.12);
+}
+
+.card-olive {
+  background: radial-gradient(circle at 72% 35%, #3B4432 0%, #242A1E 100%);
+  border: 1px solid rgba(245, 241, 235, 0.12);
+}
+
+/* Left Column Large Pair — Borderless Stage so Figures Scale Up */
+.bento-pair-images {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 16px 14px 0;
+  flex: 1;
+}
+
+/* Subtle center vertical divider between Before/After */
+.bento-pair-images::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  bottom: 12px;
+  left: 50%;
+  width: 1px;
+  background: rgba(44, 51, 37, 0.1);
+}
+
+.card-olive .bento-pair-images::before {
+  background: rgba(245, 241, 235, 0.12);
+}
+
+.bento-img-box {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 24px 4px 0;
+}
+
+.bento-img-box img {
+  width: 100%;
+  height: 295px;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+  transform: scale(1.04);
+  transform-origin: bottom center;
+}
+
+/* Pill Badges */
+.pill-tag {
+  position: absolute;
+  top: 4px;
+  left: 10px;
+  z-index: 2;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 4px;
+}
+
+.tag-flat {
+  background-color: rgba(168, 56, 42, 0.12);
+  color: #8F2D20;
+}
+
+.tag-still {
+  background-color: #2C3325;
+  color: #F5F1EB;
+}
+
+.tag-flat-dark {
+  background-color: rgba(235, 110, 92, 0.2);
+  color: #FFB4A8;
+}
+
+.tag-still-light {
+  background-color: #E7DDD0;
+  color: #1F241D;
+}
+
+/* Left Card Captions */
+.bento-large .bento-caption {
+  padding: 16px 22px 20px;
+  border-top: 1px solid rgba(44, 51, 37, 0.08);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.card-olive .bento-caption {
+  border-top: 1px solid rgba(245, 241, 235, 0.1);
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.bento-large .bento-caption h3 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 18.5px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.bento-large .bento-caption p {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.card-olive .bento-caption h3 {
+  color: #F5F1EB;
+}
+
+.card-olive .bento-caption p {
+  color: rgba(245, 241, 235, 0.78);
+}
+
+/* Right Column Compact Cards — Full-Bleed Top Image */
+.bento-compact {
+  background-color: #FAF7F2;
+  border: 1px solid rgba(44, 51, 37, 0.12);
+}
+
+.bento-compact-img {
+  width: 100%;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(44, 51, 37, 0.08);
+}
+
+.bento-compact-img img {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  object-position: center 55%;
+  display: block;
+}
+
+.bento-compact .bento-caption {
+  padding: 13px 18px 15px;
+}
+
+.bento-compact .bento-caption h4 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 15.5px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+
+.bento-compact .bento-caption p {
+  font-size: 12.8px;
+  line-height: 1.42;
+  color: var(--text-secondary);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1080px) {
+  .science-bento-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-right-col {
+    grid-template-rows: auto;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .bento-right-col {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-img-box img {
+    height: 215px;
+  }
+}
+
+
+
+/* =========================================================
+   Interactive Blueprint Explorer — High-Contrast Dark & Sand Theme
+   ========================================================= */
+.blueprint-section {
+  /* background: linear-gradient(180deg, #EBE3D7 0%, #E3D9CA 100%); */
+  background: linear-gradient(180deg, #f0e0cf 0%, #f4e8dc 100%);
+  padding: 84px 4% 96px;
+  border-top: 1px solid rgba(44, 51, 37, 0.12);
+}
+
+.blueprint-container {
+  /* max-width: 1280px; */
+  margin: 0 auto;
+}
+
+.blueprint-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+/* Pill Tab Bar */
+.blueprint-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 22px;
+  padding: 6px;
+  background-color: rgba(44, 51, 37, 0.08);
+  border: 1px solid rgba(44, 51, 37, 0.12);
+  border-radius: 999px;
+}
+
+.blueprint-tab {
+  background: transparent;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.blueprint-tab:hover {
+  background-color: rgba(44, 51, 37, 0.06);
+}
+
+.blueprint-tab.active {
+  background-color: var(--olive-dark);
+  color: #F5F1EB;
+  box-shadow: 0 4px 12px rgba(36, 42, 30, 0.22);
+}
+
+/* Split Stage Container */
+.blueprint-stage {
+  background-color: #242A1E;
+  border: 1px solid rgba(44, 51, 37, 0.2);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 22px 48px rgba(36, 42, 30, 0.14);
+}
+
+.blueprint-panel {
+  display: none;
+  grid-template-columns: 1.32fr 0.88fr;
+  align-items: stretch;
+  animation: fadePanel 0.35s ease;
+}
+
+.blueprint-panel.active {
+  display: grid;
+}
+
+@keyframes fadePanel {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Light Ivory Diagram Canvas (Keeps Callout Text Crisp) */
+.blueprint-visual {
+  background: radial-gradient(circle at center, #FFFFFF 0%, #F7F3EC 100%);
+  padding: 32px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blueprint-visual img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Deep Forest Olive Editorial Details Panel */
+.blueprint-details {
+  background: radial-gradient(circle at 80% 15%, #343D2C 0%, #22281C 100%);
+  color: #F5F1EB;
+  padding: 44px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.detail-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #E7DDD0;
+  background-color: rgba(245, 241, 235, 0.1);
+  border: 1px solid rgba(245, 241, 235, 0.16);
+  padding: 5px 11px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.blueprint-details h3 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.28;
+  color: #FAF7F2;
+  margin-bottom: 10px;
+}
+
+.blueprint-details>p {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: rgba(245, 241, 235, 0.78);
+  margin-bottom: 24px;
+}
+
+.detail-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(245, 241, 235, 0.14);
+}
+
+.detail-list li {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: rgba(245, 241, 235, 0.86);
+  padding-left: 16px;
+  position: relative;
+}
+
+.detail-list li strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.detail-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #D9CBB8;
+}
+
+@media (max-width: 960px) {
+  .blueprint-panel.active {
+    grid-template-columns: 1fr;
+  }
+
+  .blueprint-visual {
+    padding: 24px 18px;
+  }
+
+  .blueprint-details {
+    padding: 32px 24px;
+  }
+}
+
+
+
+
+/* =========================================================
+   Craft & Portability Section (Pure Cotton + Travel Sling)
+   ========================================================= */
+.craft-section {
+  background-color: var(--bg-cream);
+  box-shadow: 2px -5px 15px 13px #2727271f;
+  /* padding: 64px 4.5% 84px; */
+  /* border-top: 1px solid rgba(44, 51, 37, 0.1); */
+}
+
+.craft-container {
+  /* max-width: 1280px; */
+  margin: 0 auto;
+}
+
+.craft-bento-row {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  /* gap: 24px; */
+  align-items: stretch;
+}
+
+/* LEFT CARD: Pure Cotton Comfort Banner */
+.cotton-banner-card {
+  position: relative;
+  /* border-radius: 14px; */
+  overflow: hidden;
+  background-color: #F3E7DA;
+  /* border: 1px solid rgba(44, 51, 37, 0.12); */
+  box-shadow: 0 14px 34px rgba(44, 51, 37, 0.06);
+  display: flex;
+  align-items: center;
+  min-height: 460px;
+}
+
+.cotton-banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.cotton-overlay-content {
+  position: relative;
+  z-index: 2;
+  width: 60%;
+  padding: 44px 24px 44px 44px;
+  height: 100%;
+  display: flex;
+  align-content: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cotton-title {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(26px, 2.6vw, 36px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 30px;
+}
+
+.cotton-desc {
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: #363832;
+  /* max-width: 390px; */
+  width: 66%;
+  margin-bottom: 34px;
+}
+
+.cotton-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 125px));
+  gap: 16px;
+}
+
+.cotton-pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.cotton-pillar svg {
+  width: 30px;
+  height: 30px;
+  color: #2E2B26;
+}
+
+.cotton-pillar:first-child svg {
+  transform: scale(1.22);
+  transform-origin: center;
+}
+
+.cotton-pillar span {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.32;
+  color: var(--text-primary);
+}
+
+/* RIGHT CARD: Travel Sling Strap Included */
+.sling-card {
+  background-color: #F7F5F0;
+  border-radius: 0px;
+  overflow: hidden;
+  /* border: 1px solid rgba(44, 51, 37, 0.12); */
+  box-shadow: 0 14px 34px rgba(44, 51, 37, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sling-header {
+  text-align: center;
+  padding: 34px 24px 8px;
+}
+
+.sling-eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8C4A3B;
+  margin-bottom: 8px;
+}
+
+.sling-title {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(21px, 2vw, 26px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.sling-desc {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.sling-visual {
+  padding: 10px 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.sling-visual img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Responsive Stacking */
+@media (max-width: 1040px) {
+  .craft-bento-row {
+    grid-template-columns: 1fr;
+  }
+
+  .cotton-banner-card {
+    min-height: 400px;
+  }
+
+  .cotton-overlay-content {
+    width: 56%;
+  }
+}
+
+@media (max-width: 680px) {
+  .cotton-banner-card {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .cotton-overlay-content {
+    width: 100%;
+    padding: 32px 24px 24px;
+  }
+
+  .cotton-banner-bg {
+    position: relative;
+    height: 250px;
+    object-position: center center;
+  }
+}
