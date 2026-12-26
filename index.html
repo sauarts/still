@@ -550,6 +550,466 @@
     </div>
   </section>
 
+
+
+  <!-- Dimensions, Specifications & Colors Section -->
+  <section class="specs-colors-section" id="dimensions">
+    <div class="specs-colors-container">
+
+      <!-- Top Card: Dimensions + Specifications + Colors -->
+      <div class="dimensions-master-card">
+
+        <!-- Left: Your Existing 3-View Dimension Photo -->
+        <div class="dimensions-media">
+          <h2 class="card-serif-heading">Dimensions</h2>
+          <img src="assets/dimensions-diagram.jpg"
+            alt="Side View (100 mm), Angled View (430 mm), and Top View (560 mm x 430 mm) dimensions" />
+        </div>
+
+        <!-- Middle: Specifications Table -->
+        <div class="specifications-col">
+          <h2 class="card-serif-heading">Specifications</h2>
+          <dl class="spec-dl">
+            <div class="spec-line">
+              <dt>Overall Width</dt>
+              <dd>560 mm</dd>
+            </div>
+            <div class="spec-line">
+              <dt>Overall Length</dt>
+              <dd>430 mm</dd>
+            </div>
+            <div class="spec-line">
+              <dt>Seat Height (Max)</dt>
+              <dd>100 mm</dd>
+            </div>
+            <div class="spec-line">
+              <dt>Seat Height (Min)</dt>
+              <dd>100 mm</dd>
+            </div>
+            <div class="spec-line">
+              <dt>Weight</dt>
+              <dd>~1.1 kg</dd>
+            </div>
+            <div class="spec-line">
+              <dt>Material</dt>
+              <dd>100% Cotton Fabric</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Right: Colors Swatch List -->
+        <div class="colors-list-col">
+          <h2 class="card-serif-heading">Colors</h2>
+          <ul class="swatch-legend" id="swatchLegend">
+            <li class="swatch-item active" data-color="0"><span class="swatch-circle"
+                style="background-color: #1F2D4A;"></span><span>Deep Navy</span></li>
+            <li class="swatch-item" data-color="1"><span class="swatch-circle"
+                style="background-color: #43413E;"></span><span>Charcoal Grey</span></li>
+            <li class="swatch-item" data-color="2"><span class="swatch-circle"
+                style="background-color: #9E3B2B;"></span><span>Terracotta Red</span></li>
+            <li class="swatch-item" data-color="3"><span class="swatch-circle"
+                style="background-color: #D2B89A;"></span><span>Sand &amp; Charcoal</span></li>
+            <li class="swatch-item" data-color="4"><span class="swatch-circle"
+                style="background: linear-gradient(135deg, #1F2D4A 50%, #9E3B2B 50%);"></span><span>Indigo &amp;
+                Rust</span></li>
+            <li class="swatch-item" data-color="5"><span class="swatch-circle"
+                style="background-color: #46543A;"></span><span>Forest Green</span></li>
+            <li class="swatch-item" data-color="6"><span class="swatch-circle"
+                style="background-color: #C96B43;"></span><span>Burnt Terracotta</span></li>
+            <li class="swatch-item" data-color="7"><span class="swatch-circle"
+                style="background-color: #1E6B7B;"></span><span>Peacock Teal</span></li>
+            <li class="swatch-item" data-color="8"><span class="swatch-circle"
+                style="background-color: #63263E;"></span><span>Jamun Plum</span></li>
+            <li class="swatch-item" data-color="9"><span class="swatch-circle"
+                style="background: linear-gradient(135deg, #5F7594 50%, #B4532A 50%);"></span><span>Chambray &amp;
+                Rust</span>
+            </li>
+            <li class="swatch-item" data-color="10"><span class="swatch-circle"
+                style="background-color: #543B2B;"></span><span>Roasted Coffee</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Card: Choose Your Color (Single 6-Cushion Image + Labels) -->
+      <!-- <div class="choose-color-card" id="colors">
+        <div class="choose-color-header">
+          <h3>Choose Your Color</h3>
+          <span class="selected-color-readout" id="selectedColorReadout">Selected: <strong>Deep Navy</strong></span>
+        </div>
+
+        <div class="color-lineup-stage">
+          <img src="assets/color-lineup.jpg"
+            alt="Six Still crescent meditation cushions in Deep Navy, Forest Green, Sand Beige, Charcoal Grey, Terracotta, and Lavender Mist" />
+
+          <div class="color-lineup-labels" id="colorLineupLabels">
+            <button type="button" class="lineup-label active" data-color="0">Deep Navy</button>
+            <button type="button" class="lineup-label" data-color="1">Forest Green</button>
+            <button type="button" class="lineup-label" data-color="2">Sand Beige</button>
+            <button type="button" class="lineup-label" data-color="3">Charcoal Grey</button>
+            <button type="button" class="lineup-label" data-color="4">Terracotta</button>
+            <button type="button" class="lineup-label" data-color="5">Lavender Mist</button>
+          </div>
+        </div>
+      </div> -->
+
+    </div>
+  </section>
+
+  <!-- Choose Your Still — Slideable Colorway Product Cards + Trust Column -->
+  <section class="choose-still-section" id="product">
+    <div class="choose-still-container">
+
+      <div class="choose-still-header">
+        <h2 class="choose-still-title">Choose Your Still</h2>
+        <div class="carousel-nav-group">
+          <button type="button" class="carousel-arrow" id="stillPrevBtn" aria-label="Previous colors">&larr;</button>
+          <button type="button" class="carousel-arrow" id="stillNextBtn" aria-label="Next colors">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="choose-still-layout">
+
+        <!-- Left: Slideable Product Track -->
+        <div class="still-slider-window" id="stillSliderWindow">
+          <div class="still-slider-track" id="stillSliderTrack">
+
+            <!-- Card 0: Deep Navy -->
+            <article class="still-product-card active" data-color="0">
+              <span class="still-badge">BEST SELLER</span>
+              <div class="still-card-top">
+                <h3 class="still-color-title">Deep Navy</h3>
+                <p class="still-color-sub">Navy Top &bull; Sand Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color1.jpeg" alt="Still Cushion in Deep Navy and Sand" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 1: Charcoal Grey -->
+            <article class="still-product-card" data-color="1">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Charcoal Grey</h3>
+                <p class="still-color-sub">Charcoal Top &bull; Sand Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color2.jpeg" alt="Still Cushion in Charcoal Grey and Sand" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 2: Terracotta Red -->
+            <article class="still-product-card" data-color="2">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Terracotta Red</h3>
+                <p class="still-color-sub">Rust Red Top &bull; Sand Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color3.jpeg" alt="Still Cushion in Terracotta Red and Sand" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 3: Sand & Charcoal -->
+            <article class="still-product-card" data-color="3">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Sand &amp; Charcoal</h3>
+                <p class="still-color-sub">Sand Top &bull; Charcoal Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color4.jpeg" alt="Still Cushion in Sand and Charcoal" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 4: Indigo & Rust -->
+            <article class="still-product-card" data-color="4">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Indigo &amp; Rust</h3>
+                <p class="still-color-sub">Navy Top &bull; Terracotta Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color5.jpeg" alt="Still Cushion in Indigo and Rust" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 5: Forest Green -->
+            <article class="still-product-card" data-color="5">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Forest Green</h3>
+                <p class="still-color-sub">Olive Green Top &bull; Sand Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color6.jpeg" alt="Still Cushion in Forest Green and Sand" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 6: Burnt Terracotta -->
+            <article class="still-product-card" data-color="6">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Burnt Terracotta</h3>
+                <p class="still-color-sub">Warm Clay Top &bull; Sand Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color7.jpeg" alt="Still Cushion in Burnt Terracotta and Sand" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 7: Peacock Teal -->
+            <article class="still-product-card" data-color="7">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Peacock Teal</h3>
+                <p class="still-color-sub">Teal Top &bull; Kora Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color8.jpeg" alt="Still Cushion in Peacock Teal and Kora" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 8: Jamun Plum -->
+            <article class="still-product-card" data-color="8">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Jamun Plum</h3>
+                <p class="still-color-sub">Plum Top &bull; Sand Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color9.jpeg" alt="Still Cushion in Jamun Plum and Sand" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 9: Chambray & Rust -->
+            <article class="still-product-card" data-color="9">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Chambray &amp; Rust</h3>
+                <p class="still-color-sub">Slate Blue Top &bull; Terracotta Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color10.jpeg" alt="Still Cushion in Chambray Blue and Rust" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+            <!-- Card 10: Roasted Coffee -->
+            <article class="still-product-card" data-color="10">
+              <div class="still-card-top">
+                <h3 class="still-color-title">Roasted Coffee</h3>
+                <p class="still-color-sub">Espresso Brown Top &bull; Kora Side</p>
+              </div>
+              <div class="still-card-img">
+                <img src="assets/color11.jpeg" alt="Still Cushion in Roasted Coffee and Kora" draggable="false" />
+              </div>
+              <div class="still-card-footer">
+                <span class="still-price">&#8377;4,999</span>
+                <a href="#buy" class="still-shop-btn">SHOP NOW</a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Extreme Right: Dark Olive Trust Guarantees Card -->
+        <aside class="still-trust-panel">
+          <div class="trust-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+              <path d="M15 18H9" />
+              <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+              <circle cx="17" cy="18" r="2" />
+              <circle cx="7" cy="18" r="2" />
+            </svg>
+            <div>
+              <h4>Free Shipping</h4>
+              <p>Across India</p>
+            </div>
+          </div>
+
+          <div class="trust-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+              <path d="M3 3v5h5" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            <div>
+              <h4>30 Day Returns</h4>
+              <p>No questions asked</p>
+            </div>
+          </div>
+
+          <div class="trust-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <div>
+              <h4>1 Year Warranty</h4>
+              <p>Built to last</p>
+            </div>
+          </div>
+
+          <div class="trust-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            <div>
+              <h4>Secure Payments</h4>
+              <p>100% safe checkout</p>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+      <!-- Bottom Indicator Dots -->
+      <div class="still-dots-bar" id="stillDotsBar">
+        <button type="button" class="still-dot active" data-color="0" aria-label="Deep Navy"></button>
+        <button type="button" class="still-dot" data-color="1" aria-label="Charcoal Grey"></button>
+        <button type="button" class="still-dot" data-color="2" aria-label="Terracotta Red"></button>
+        <button type="button" class="still-dot" data-color="3" aria-label="Sand &amp; Charcoal"></button>
+        <button type="button" class="still-dot" data-color="4" aria-label="Indigo &amp; Rust"></button>
+        <button type="button" class="still-dot" data-color="5" aria-label="Forest Green"></button>
+        <button type="button" class="still-dot" data-color="6" aria-label="Burnt Terracotta"></button>
+        <button type="button" class="still-dot" data-color="7" aria-label="Peacock Teal"></button>
+        <button type="button" class="still-dot" data-color="8" aria-label="Jamun Plum"></button>
+        <button type="button" class="still-dot" data-color="9" aria-label="Chambray &amp; Rust"></button>
+        <button type="button" class="still-dot" data-color="10" aria-label="Roasted Coffee"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pure Cotton Comfort Banner Section -->
+  <!-- Craft & Portability Section (Pure Cotton + Travel Sling) -->
+  <section class="craft-section" id="materials">
+    <div class="craft-container">
+      <div class="craft-bento-row">
+
+        <!-- LEFT CARD (60%): Pure Cotton Comfort Banner -->
+        <article class="cotton-banner-card">
+          <img src="assets/zipper.jpg"
+            alt="Wooden bowl of raw white cotton bolls on folded navy and burgundy cotton fabrics"
+            class="cotton-banner-bg" />
+
+          <div class="cotton-overlay-content">
+            <div>
+              <h2 class="cotton-title">Removable, Washable Cover</h2>
+              <p class="cotton-desc">
+                A wide concealed bottom zipper lets you slip off the outer cotton cover in seconds—keeping your seat
+                fresh for years of
+                daily practice.
+              </p>
+            </div>
+
+
+            <div class="cotton-pillars">
+              <!-- Icon 1: Premium Cotton Fabric -->
+              <!-- Icon 1: Concealed Zipper -->
+              <div class="cotton-pillar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M10 3v18" />
+                  <path d="M14 3v18" />
+                  <path d="M10 6h4" />
+                  <path d="M10 10h4" />
+                  <path d="M10 14h4" />
+                  <rect x="9" y="16" width="6" height="4" rx="1" />
+                </svg>
+                <span>Concealed<br>Bottom Zipper</span>
+              </div>
+
+              <!-- Icon 2: Machine Washable -->
+              <div class="cotton-pillar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 3.5c-3.5 4.5-6 7.6-6 10.8a6 6 0 0 0 12 0c0-3.2-2.5-6.3-6-10.8z" />
+                  <path d="M18.5 4.5v3" />
+                  <path d="M17 6h3" />
+                </svg>
+                <span>Easy Machine<br>Washable</span>
+              </div>
+
+              <!-- Icon 3: Inner Stuffed Cushion -->
+              <div class="cotton-pillar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M4 14.5C4 11 7.5 8 12 8s8 3 8 6.5c0 2-1.8 3.5-4 3.5-1.6 0-2.8-.8-4-.8s-2.4.8-4 .8c-2.2 0-4-1.5-4-3.5z" />
+                  <path d="M8.5 13c2.2 1 4.8 1 7 0" />
+                </svg>
+                <span>Sealed Inner<br>Cushion Core</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- RIGHT CARD (40%): Travel Sling Strap Included -->
+
+        <article class="sling-card">
+          <div class="sling-header">
+            <span class="sling-eyebrow">Portable Practice</span>
+            <h3 class="sling-title">
+              Take Your Practice Anywhere
+            </h3>
+            <!-- <p class="sling-desc">
+              Hands-free carry bag &amp; shoulder strap built for retreats, studios &amp; travel
+            </p> -->
+          </div>
+
+          <div class="sling-visual">
+            <img src="assets/sling-walking.png"
+              alt="Navy crescent meditation cushion hanging inside its cotton travel sling bag" />
+          </div>
+
+          <!-- <div class="sling-walking-image"
+            style="background: url('assets/slign-walking.jpg'); background-size:cover; height:100%;">
+
+          </div> -->
+        </article>
+
+
+      </div>
+    </div>
+  </section>
+
+
   <script>
 
     const heroSlides = [
@@ -707,6 +1167,179 @@
         document.querySelector(`.blueprint-panel[data-panel="${target}"]`).classList.add("active");
       });
     });
+  </script>
+
+  <script>const colorItems = document.querySelectorAll(".swatch-item");
+    const lineupLabels = document.querySelectorAll(".lineup-label");
+    const colorReadout = document.getElementById("selectedColorReadout");
+    const colorNames = [
+      "Deep Navy",
+      "Forest Green",
+      "Sand Beige",
+      "Charcoal Grey",
+      "Terracotta",
+      "Lavender Mist"
+    ];
+
+    function selectColor(index) {
+      colorItems.forEach((item, i) => item.classList.toggle("active", i === index));
+      lineupLabels.forEach((btn, i) => btn.classList.toggle("active", i === index));
+      if (colorReadout) {
+        colorReadout.innerHTML = `Selected: <strong>${colorNames[index]}</strong>`;
+      }
+    }
+
+    colorItems.forEach((item) => {
+      item.addEventListener("click", () => {
+        selectColor(parseInt(item.getAttribute("data-color"), 10));
+      });
+    });
+
+    lineupLabels.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectColor(parseInt(btn.getAttribute("data-color"), 10));
+      });
+    });</script>
+
+
+  <script>
+    const specSwatchItems = document.querySelectorAll("#swatchLegend .swatch-item");
+    const sliderWindow = document.getElementById("stillSliderWindow");
+    const stillTrack = document.getElementById("stillSliderTrack");
+    const stillCards = document.querySelectorAll(".still-product-card");
+    const stillDots = document.querySelectorAll(".still-dot");
+    const prevBtn = document.getElementById("stillPrevBtn");
+    const nextBtn = document.getElementById("stillNextBtn");
+
+    let activeColorIdx = 0;
+    let currentTranslate = 0;
+    let isDragging = false;
+    let startX = 0;
+    let prevTranslate = 0;
+    let dragMoved = false;
+
+    function getVisibleCardsCount() {
+      if (window.innerWidth <= 520) return 1;
+      if (window.innerWidth <= 760) return 2;
+      return 3;
+    }
+
+    function getStepWidth() {
+      if (!stillCards[0]) return 0;
+      return stillCards[0].offsetWidth + 18; // card width + 18px gap
+    }
+
+    function selectStillColor(index) {
+      const total = stillCards.length;
+      activeColorIdx = Math.max(0, Math.min(index, total - 1));
+
+      // Sync Specifications Swatch List
+      specSwatchItems.forEach((item, i) => {
+        item.classList.toggle("active", i === activeColorIdx);
+      });
+
+      // Sync Active Card & Dots
+      stillCards.forEach((card, i) => {
+        card.classList.toggle("active", i === activeColorIdx);
+      });
+      stillDots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === activeColorIdx);
+      });
+
+      // Snap Track Position
+      const visibleCount = getVisibleCardsCount();
+      const maxStart = Math.max(0, total - visibleCount);
+      const startIndex = Math.min(activeColorIdx, maxStart);
+
+      currentTranslate = -startIndex * getStepWidth();
+      prevTranslate = currentTranslate;
+      if (stillTrack) {
+        stillTrack.style.transform = `translateX(${currentTranslate}px)`;
+      }
+    }
+
+    // Mouse & Touch Drag with Snap
+    function dragStart(clientX) {
+      isDragging = true;
+      dragMoved = false;
+      startX = clientX;
+      sliderWindow.classList.add("is-dragging");
+      stillTrack.classList.add("is-dragging");
+    }
+
+    function dragMove(clientX) {
+      if (!isDragging) return;
+      const diff = clientX - startX;
+      if (Math.abs(diff) > 6) dragMoved = true;
+      currentTranslate = prevTranslate + diff;
+      stillTrack.style.transform = `translateX(${currentTranslate}px)`;
+    }
+
+    function dragEnd() {
+      if (!isDragging) return;
+      isDragging = false;
+      sliderWindow.classList.remove("is-dragging");
+      stillTrack.classList.remove("is-dragging");
+
+      const movedBy = currentTranslate - prevTranslate;
+      const step = getStepWidth();
+
+      if (Math.abs(movedBy) > step * 0.22) {
+        const cardsShifted = Math.round(-movedBy / step) || (movedBy < 0 ? 1 : -1);
+        selectStillColor(activeColorIdx + cardsShifted);
+      } else {
+        selectStillColor(activeColorIdx); // Snap back cleanly
+      }
+    }
+
+    if (sliderWindow) {
+      sliderWindow.addEventListener("mousedown", (e) => dragStart(e.clientX));
+      window.addEventListener("mousemove", (e) => dragMove(e.clientX));
+      window.addEventListener("mouseup", dragEnd);
+
+      sliderWindow.addEventListener("touchstart", (e) => dragStart(e.touches[0].clientX), { passive: true });
+      sliderWindow.addEventListener("touchmove", (e) => dragMove(e.touches[0].clientX), { passive: true });
+      sliderWindow.addEventListener("touchend", dragEnd);
+    }
+
+    // Click Handlers (Ignore accidental click right after dragging)
+    stillCards.forEach((card) => {
+      card.addEventListener("click", (e) => {
+        if (dragMoved) {
+          e.preventDefault();
+          return;
+        }
+        selectStillColor(parseInt(card.getAttribute("data-color"), 10));
+      });
+    });
+
+    specSwatchItems.forEach((item) => {
+      item.addEventListener("click", () => {
+        const idx = parseInt(item.getAttribute("data-color"), 10);
+        selectStillColor(idx);
+        document.getElementById("product").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    });
+
+    stillDots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        selectStillColor(parseInt(dot.getAttribute("data-color"), 10));
+      });
+    });
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", () => {
+        selectStillColor(activeColorIdx === 0 ? stillCards.length - 1 : activeColorIdx - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", () => {
+        selectStillColor(activeColorIdx === stillCards.length - 1 ? 0 : activeColorIdx + 1);
+      });
+    }
+
+    window.addEventListener("resize", () => selectStillColor(activeColorIdx));
   </script>
 </body>
 

@@ -1168,3 +1168,562 @@ css
     object-position: center center;
   }
 }
+
+
+/* =========================================================
+   Dimensions, Specifications & Choose Your Color Section
+   ========================================================= */
+.specs-colors-section {
+  background: linear-gradient(180deg, #EFE4D6 0%, #F5F1EB 100%);
+  /* padding: 64px 4.5% 88px; */
+  border-top: 1px solid rgba(44, 51, 37, 0.1);
+}
+
+.specs-colors-container {
+  /* max-width: 1280px; */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  /* gap: 24px; */
+}
+
+.card-serif-heading {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 18px;
+}
+
+/* Top Master Card */
+.dimensions-master-card {
+  background-color: #F6EFE6;
+  border: 1px solid rgba(44, 51, 37, 0.12);
+  border-radius: 14px;
+  padding: 32px 36px;
+  display: grid;
+  grid-template-columns: 1.55fr 0.85fr 0.65fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.dimensions-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* Middle Specifications Column */
+.specifications-col {
+  padding-left: 24px;
+  border-left: 1px solid rgba(44, 51, 37, 0.1);
+}
+
+.spec-dl {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.spec-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 13.5px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(44, 51, 37, 0.08);
+}
+
+.spec-line:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.spec-line dt {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.spec-line dd {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Right Colors Swatch List */
+.colors-list-col {
+  padding-left: 24px;
+  border-left: 1px solid rgba(44, 51, 37, 0.1);
+}
+
+.swatch-legend {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.swatch-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 3px 6px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.swatch-item:hover,
+.swatch-item.active {
+  background-color: rgba(44, 51, 37, 0.07);
+  font-weight: 600;
+}
+
+.swatch-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 0 1px rgba(44, 51, 37, 0.22);
+}
+
+.swatch-item.active .swatch-circle {
+  box-shadow: 0 0 0 2px var(--olive-dark);
+}
+
+/* Bottom Choose Your Color Card */
+.choose-color-card {
+  background-color: #F6EFE6;
+  border: 1px solid rgba(44, 51, 37, 0.12);
+  border-radius: 14px;
+  padding: 30px 36px 10px;
+}
+
+.choose-color-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.choose-color-header h3 {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.selected-color-readout {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+.selected-color-readout strong {
+  color: var(--text-primary);
+}
+
+.color-lineup-stage img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.color-lineup-labels {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.lineup-label {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 7px 6px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lineup-label:hover {
+  color: var(--text-primary);
+  background-color: rgba(44, 51, 37, 0.05);
+}
+
+.lineup-label.active {
+  background-color: var(--olive-dark);
+  color: #F5F1EB;
+  font-weight: 600;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1080px) {
+  .dimensions-master-card {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .specifications-col,
+  .colors-list-col {
+    padding-left: 0;
+    padding-top: 22px;
+    border-left: none;
+    border-top: 1px solid rgba(44, 51, 37, 0.1);
+  }
+
+  .swatch-legend {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+
+  .dimensions-master-card,
+  .choose-color-card {
+    padding: 24px 20px;
+  }
+
+  .swatch-legend {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .color-lineup-labels {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+
+/* =========================================================
+   Choose Your Still — Slideable Colorway Cards + Trust Panel
+   ========================================================= */
+.choose-still-section {
+  background-color: var(--bg-cream);
+  padding: 56px 4.5% 88px;
+}
+
+.choose-still-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.choose-still-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.choose-still-title {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 400;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.carousel-nav-group {
+  position: absolute;
+  right: 0;
+  display: flex;
+  gap: 8px;
+}
+
+.carousel-arrow {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(44, 51, 37, 0.22);
+  background-color: #FAF7F2;
+  color: var(--text-primary);
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.carousel-arrow:hover {
+  background-color: var(--olive-dark);
+  color: #F5F1EB;
+  border-color: var(--olive-dark);
+}
+
+/* Main Split: 3-Card Carousel on Left + Fixed Trust Box on Far Right */
+.choose-still-layout {
+  display: grid;
+  grid-template-columns: 1fr 245px;
+  gap: 20px;
+  align-items: stretch;
+}
+
+
+.still-slider-track {
+  display: flex;
+  gap: 18px;
+  transition: transform 0.42s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.still-slider-window {
+  overflow: hidden;
+  padding-top: 14px;
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.still-slider-window.is-dragging {
+  cursor: grabbing;
+}
+
+.still-slider-track.is-dragging {
+  transition: none !important;
+}
+
+.still-card-img img {
+  width: 100%;
+  max-height: 150px;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: multiply;
+  /* Melts the white JPEG backdrop cleanly into the ivory card */
+  pointer-events: none;
+}
+
+/* Optional: 2-column compact grid for the 11 swatches in Dimensions & Specifications */
+.swatch-legend {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 10px;
+}
+
+/* Individual Colorway Product Card (Shows 3 at a time) */
+.still-product-card {
+  position: relative;
+  flex: 0 0 calc((100% - 36px) / 3);
+  background-color: #FAF7F2;
+  border: 1.5px solid rgba(44, 51, 37, 0.12);
+  border-radius: 12px;
+  padding: 26px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.still-product-card:hover {
+  border-color: rgba(44, 51, 37, 0.35);
+}
+
+.still-product-card.active {
+  background-color: #FFFFFF;
+  border: 2px solid var(--olive-dark);
+}
+
+.still-badge {
+  position: absolute;
+  top: -12px;
+  left: 18px;
+  background-color: #E3DBD0;
+  color: var(--text-primary);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(44, 51, 37, 0.12);
+}
+
+.still-color-title {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.still-color-sub {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #6B5B4E;
+  margin-bottom: 8px;
+}
+
+.still-color-note {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.still-card-img {
+  /* padding: 18px 8px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.still-card-img img {
+  width: 100%;
+  max-height: 185px;
+  object-fit: contain;
+  display: block;
+}
+
+.still-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(44, 51, 37, 0.08);
+}
+
+.still-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.still-shop-btn {
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  background-color: #F4EFE7;
+  border: 1px solid rgba(44, 51, 37, 0.25);
+  padding: 9px 18px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.still-product-card.active .still-shop-btn,
+.still-shop-btn:hover {
+  background-color: var(--olive-dark);
+  color: #F5F1EB;
+  border-color: var(--olive-dark);
+}
+
+/* Extreme Right: Dark Olive Trust Guarantees Panel */
+.still-trust-panel {
+  margin-top: 14px;
+  /* Aligns top with product cards */
+  background-color: #46513A;
+  color: #F5F1EB;
+  border-radius: 12px;
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.trust-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.trust-row svg {
+  width: 24px;
+  height: 24px;
+  color: #E7DDD0;
+  flex-shrink: 0;
+}
+
+.trust-row h4 {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 2px;
+}
+
+.trust-row p {
+  font-size: 11.5px;
+  color: rgba(245, 241, 235, 0.78);
+}
+
+/* Centered Bottom Dots */
+.still-dots-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding-right: 265px;
+  /* Centers dots directly under the 3 product cards */
+}
+
+.still-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background-color: rgba(44, 51, 37, 0.22);
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.25s ease;
+}
+
+.still-dot.active {
+  width: 24px;
+  background-color: var(--olive-dark);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1100px) {
+  .choose-still-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .still-trust-panel {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 8px;
+  }
+
+  .still-dots-bar {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .still-product-card {
+    flex: 0 0 calc((100% - 18px) / 2);
+  }
+
+  .carousel-nav-group {
+    position: static;
+    margin-left: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .still-product-card {
+    flex: 0 0 100%;
+  }
+
+  .still-trust-panel {
+    grid-template-columns: 1fr;
+  }
+}
