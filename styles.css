@@ -2824,3 +2824,29 @@ css
   line-height: 1.5;
   color: #2E3624;
 }
+
+
+
+
+.sling-tint-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  mix-blend-mode: multiply;
+  margin-bottom: 12px;
+}
+
+.sling-tint-wrap img {
+  margin-bottom: 0 !important;
+  mix-blend-mode: normal !important;
+}
+
+.sling-tint-layer {
+  position: absolute;
+  inset: 0;
+  background-color: transparent;
+  mix-blend-mode: color;
+  pointer-events: none;
+  transition: background-color 0.2s ease;
+}
